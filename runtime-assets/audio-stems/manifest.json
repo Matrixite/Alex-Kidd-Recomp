@@ -1,0 +1,55 @@
+{
+  "romSha256": "2350db9a337486a673dcc82e6ca9885dc47793759b5ca884607448bd0259a948",
+  "method": "Original driver, single original track header in derived Z80 RAM; only selected slot active.",
+  "limitation": "Isolation changes initialization cycle count and oscillator phase. Stems do not bit-exactly reconstruct the mixed export.",
+  "stems": [
+    {
+      "id": 166,
+      "mask": 4,
+      "file": "audio-stems/A6-slot-2.wav",
+      "samples": 55012,
+      "sha256": "524590e1e392ff47a2843917feb8a1034f5cff3129edb15d5b4a391c7e0e13f1",
+      "recombinedMaxError": 13743
+    },
+    {
+      "id": 166,
+      "mask": 8,
+      "file": "audio-stems/A6-slot-3.wav",
+      "samples": 55012,
+      "sha256": "ae88d70551b53841913f335c990993cd75e09f5a713df8fb68fc7a9ea1348431",
+      "recombinedMaxError": 13743
+    },
+    {
+      "id": 175,
+      "mask": 4,
+      "file": "audio-stems/AF-slot-2.wav",
+      "samples": 36379,
+      "sha256": "ef9ec7dd37b27017bbe05e016f8b166f5eb9f1878de1c4ebc781e3ec6d061f70",
+      "recombinedMaxError": 7013
+    },
+    {
+      "id": 175,
+      "mask": 8,
+      "file": "audio-stems/AF-slot-3.wav",
+      "samples": 36379,
+      "sha256": "6d9e19d2aa32922760c3b33fc7f2d38b5b6fe5d1e1114be2ce7715925c8af2f5",
+      "recombinedMaxError": 7013
+    },
+    {
+      "id": 183,
+      "mask": 4,
+      "file": "audio-stems/B7-slot-2.wav",
+      "samples": 31942,
+      "sha256": "18a2c12cdb977c28f089eff83e843ec6a5fea0f5eb91b6304f51fccf13751d1c",
+      "recombinedMaxError": 6709
+    },
+    {
+      "id": 183,
+      "mask": 8,
+      "file": "audio-stems/B7-slot-3.wav",
+      "samples": 31942,
+      "sha256": "514d23c93da044415961a827170085a617fb356b2d87d796664e88f112b4995c",
+      "recombinedMaxError": 6709
+    }
+  ]
+}

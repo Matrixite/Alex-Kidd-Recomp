@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "repositories": [
+    {"repository":"mstan/segagenesisrecomp","commit":"64d9c1459850ebe739a33b5116ee7c2cffb5d47e","directory":"vendor/genesis"},
+    {"repository":"mstan/m68k-recomp-core","commit":"e9ebf608933969903edd80ac0b79d41ddb2f013e","directory":"vendor/genesis/external/m68k-recomp-core"},
+    {"repository":"mstan/z80-recomp-core","commit":"0e6606a41245d54c5fd0c3dc322ef9d6890d3923","directory":"vendor/genesis/external/z80-recomp-core"},
+    {"repository":"RetroPortingToolKit/rbengine","commit":"2a03e73693acee0fb78076ea058642c931bef12e","directory":"vendor/genesis/external/rbengine"},
+    {"repository":"RetroPortingToolKit/recomp-net","commit":"2103d5eef111ce98846f017fb12d90f5cbe763e6","directory":"vendor/genesis/external/recomp-net"}
+  ]
+}

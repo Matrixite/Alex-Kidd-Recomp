@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-27",
+  "nativeTestsPassed": 11,
+  "jankenRouteFrames": 8602,
+  "pairedOriginalHdPassed": true,
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "audioCommandsIdentical": true,
+  "dialogueGoldVerified": true,
+  "moneyCounterHdVerified": true,
+  "pushPromptHdAndBlinkVerified": true,
+  "packagedImageMatchesSource": true,
+  "packageHashesVerified": 350,
+  "alternateWorkingDirectoryLaunchPassed": true,
+  "visualFramesReviewed": [
+    7000,
+    7300,
+    7600,
+    8000,
+    8600
+  ],
+  "otherStoryGlyphPixelsChanged": 0,
+  "allOpponentsPlayed": false,
+  "executableSha256": "5434bca02ca59ad9c8195d0cdcf30122ae510fcaa2c4a6a311de322afd9ba342"
+}

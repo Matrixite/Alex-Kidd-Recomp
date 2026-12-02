@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-24",
+  "status": "development build",
+  "fullPlaythroughVerified": false,
+  "romSha256": "2350db9a337486a673dcc82e6ca9885dc47793759b5ca884607448bd0259a948",
+  "verified": [
+    "Native title, movement, jump, punch, death/reload and original pause in bounded input runs",
+    "All 11 controlled stage loads: scene, stage, map address and player x/y match Genesis Plus GX",
+    "HD mode preserves guest RAM and original framebuffer in paired 2001-frame runs",
+    "Natural and retro modes preserve guest RAM while producing distinct audible PCM",
+    "Round 3 swimming and Round 10 helicopter in controlled stage-load fixtures",
+    "Read-only scene decode, source-coordinate asset bindings, 353 mapped sprite frames",
+    "Sprite/sprite ownership before plane priority, with a synthetic overlap regression",
+    "Music intro/loop, pause, reset, voice and partial SFX-channel interruption tests",
+    "Release package validation rejects stale binaries, stale asset index and Debug build receipts",
+    "First town Janken match entered through ordinary inputs: HD/original guest RAM and native framebuffer identical through the tie result; countdown08B and voice101 accepted",
+    "HD Janken theatre, supplied player/opponent/cheering/choice sprites and enlarged supplied pendant visually inspected at1280x896",
+    "Game Over retains HD stage scenery and live native message; ordinary-input route preserves guest RAM through return to title",
+    "HD object atlas covers 108 nonempty source tile identities: all used interactive block placements in both planes of all 11 rounds, moving platforms and shared clouds",
+    "Exact live VRAM/palette matching rejects changed or cleared objects; native tests cover tile flips, palette identity and relocated banks",
+    "HD chests and platforms verified in the ordinary-input Game Over route with unchanged simulation and live message",
+    "Opening story at ROM 03A2C2–03A4BF renders smooth gold lettering; full idle sequence and Start skip preserve guest RAM and original framebuffer",
+    "HD story beginning, middle and final lines visually inspected; font matching, edge clipping and transparent atlas gutters verified",
+    "F10 and controller L3 switch original/HD output live from either launch mode; title, story, gameplay and Game Over comparisons preserve guest RAM and native framebuffer",
+    "Portable toggle verification completed eight runs and sixteen display-mode comparisons with identical audio command sequences"
+  ],
+  "stageLoadEvidence": "round-loads.json",
+  "originalGraphicsFallback": [
+    "Unknown scenes",
+    "Unrecognized modified map tiles",
+    "Unmapped sprites and HUD",
+    "Unknown animated terrain phase",
+    "Round 10 has intentionally empty remastered scenery maps",
+    "Janken dialogue, prompts, currency and unmapped prize graphics"
+  ],
+  "remaining": [
+    "Complete unmodified start-to-ending playthrough and natural transitions between all rounds",
+    "Full shops, other Janken opponents and win/loss branches, bosses, continues and ending sequences",
+    "Scanline sprite limits, masking and palette/fade transitions",
+    "Sustained-effect seam audition and special-effect channel preemption",
+    "Physical controller, fullscreen and window-resize interactive validation"
+  ],
+  "limitations": [
+    "Stage selectors are injected during loading cards; these are not complete-level playthroughs",
+    "Dynamic work-RAM helpers still use the runtime interpreter",
+    "Save-state and rewind resume are disabled because the adapter does not support them",
+    "Independent SFX track exports change oscillator phase and do not sum bit-exactly to the mixed originals"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "romSha256":"2350db9a337486a673dcc82e6ca9885dc47793759b5ca884607448bd0259a948",
+  "endian":"big",
+  "fields":[
+    {"name":"scene","address":"FFC141","bytes":1,"evidence":["366A-3692 dispatches scene & 7C","6D56 sets title active bit"],"values":{"84":"title","88":"gameplay","8C":"demo","9C":"pause menu","B0":"round card"}},
+    {"name":"roundZeroBased","address":"FFFE0A","bytes":2,"evidence":["3F66-3F6C indexes stage pointer table 3FA2"]},
+    {"name":"planeAScroll","address":"FFC234","bytes":2,"evidence":["3E3E writes A H-scroll","757C-75A4 initializes position and world offset"],"camera":"level source width minus scroll"},
+    {"name":"planeBScroll","address":"FFC254","bytes":2,"evidence":["3E42 writes B H-scroll","7582 initializes B scroll"]},
+    {"name":"verticalScroll","address":"FFC244","bytes":2,"evidence":["3E46-3E56 writes both V-scroll words"]},
+    {"name":"objects","address":"FFD000","stride":64,"count":69,"evidence":["3AAE-3AEE loops object slots","3916-3978 builds SAT from object"],"fields":{"0":"object id and active bit","2":"flags bit6 hidden","6":"32-bit ROM frame pointer","19":"tile attribute modifier","20":"16.16 screen Y including hardware origin 128","24":"16.16 screen X including hardware origin 128"}},
+    {"name":"terrainAnimationPhase","address":"FFC503","bytes":1,"evidence":["44D0-4506 copies three animation blocks, advances phase modulo 4"]}
+  ],
+  "limitations":["Snapshots differ by several simulation ticks during boot; not cycle-exact reference equality","Object frame metadata may be absent for some scenes; native rendering must remain available"]
+}

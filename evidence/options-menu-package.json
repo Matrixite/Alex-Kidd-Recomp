@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-25",
+  "executableSha256": "388b83df03424a217399f613f4986e298abc9ca4ae4f131e26f1db4cda19abf6",
+  "nativeChecks": 10,
+  "nodeTests": 19,
+  "targetedPackageTests": 2,
+  "packageHashedFiles": 350,
+  "runtimeAssets": 323,
+  "packageRuns": 5,
+  "packageFrames": 16910,
+  "outputComparisonCheckpoints": 18,
+  "guestRamIdenticalAcrossGraphicsModes": true,
+  "nativeFramebufferIdenticalAcrossGraphicsModes": true,
+  "audioCommandsIdenticalAcrossGraphicsModes": true,
+  "heldStartCompiledAndInterpreted": true,
+  "selectedSettingsCarryIntoGameplay": true,
+  "referenceSampledFieldComparisons": 31,
+  "physicalControllerTested": false,
+  "completePlaythroughTested": false
+}

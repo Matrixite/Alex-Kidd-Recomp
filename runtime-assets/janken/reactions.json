@@ -1,0 +1,126 @@
+{
+  "image": "windows-recomp/runtime-assets/janken/reactions-hd.png",
+  "frames": [
+    {
+      "address": 238018,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238052,
+      "rect": {
+        "x": 320,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238070,
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238088,
+      "rect": {
+        "x": 960,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238106,
+      "rect": {
+        "x": 1280,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238124,
+      "rect": {
+        "x": 1600,
+        "y": 0,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238168,
+      "rect": {
+        "x": 0,
+        "y": 320,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238180,
+      "rect": {
+        "x": 320,
+        "y": 320,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238198,
+      "rect": {
+        "x": 640,
+        "y": 320,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238230,
+      "rect": {
+        "x": 960,
+        "y": 320,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    },
+    {
+      "address": 238252,
+      "rect": {
+        "x": 1280,
+        "y": 320,
+        "w": 320,
+        "h": 320
+      },
+      "pivotX": 160,
+      "pivotY": 224
+    }
+  ]
+}

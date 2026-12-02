@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-26",
+  "routes": 2,
+  "runs": 8,
+  "frames": 22216,
+  "modeComparisons": 16,
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "audioCommandsIdentical": true,
+  "keyboard": "F10",
+  "controller": "L3",
+  "physicalControllerTested": false,
+  "executableSha256": "2b57c39ef9c802d6cffcce8238d15d53f8108d0a7aed2bd99405aef689b07bde",
+  "gameplayOnly": true,
+  "allowedScenes": [
+    "0x88",
+    "0x94"
+  ],
+  "blockedScreensVerified": [
+    "title",
+    "opening story 0x03A2C2–0x03A4BF",
+    "Game Over",
+    "return to title",
+    "Options (separate packaged regression)"
+  ],
+  "hostModalWiringVerified": true
+}

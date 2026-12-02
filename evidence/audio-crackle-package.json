@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-26",
+  "executableSha256": "0593823d40554f8add65695ed7e33f7fd3c139409db70d032bb41dfd3f0bc25f",
+  "nativeTests": 10,
+  "nodeTests": 19,
+  "packagedSoundtracks": [
+    "natural",
+    "retro",
+    "original"
+  ],
+  "packageHashes": 350,
+  "steadyBufferMs": 180,
+  "startupPrerollMs": 200,
+  "ringCapacityMs": 300,
+  "physicalLoopbackCapture": false,
+  "playback": {
+    "portable": true,
+    "frames": 2400,
+    "seconds": 48.4122327,
+    "fps": 49.574,
+    "pushed": 10704000,
+    "pulled": 2325504,
+    "concealed": 0,
+    "concealEvents": 0,
+    "overflow": 0
+  }
+}

@@ -1,0 +1,43 @@
+[game]
+output_prefix = "alex"
+jump_table_autodiscovery = true
+discovery_files = ["discovery.toml"]
+
+[ram_layout]
+# Only reset-stack fields are currently established. Zero telemetry fields
+# deliberately mean unavailable; no Sonic addresses are imported.
+initial_ssp = 0x00FFFD00
+vbla_stack = 0x00FFFD00
+intr_stack = 0x00FFFD00
+game_mode = 0xFFC141
+vint_runcount = 0
+vint_routine = 0
+plc_pending = 0
+player_object = 0xFFD000
+level_modes = [0x88, 0x8C]
+
+[functions]
+# Reset and interrupt vectors read directly from the SHA-256-verified ROM.
+extra = [0x35BE, 0x36C6]
+
+# Options initialization unmasks V-int at $606A, then returns directly to
+# the dispatcher without WaitForVBlank. Service its pending hardware IRQ
+# before the dispatcher masks interrupts again and tests the stale Start edge.
+[[widescreen_site]]
+addr = 0x606E
+kind = "game_hook"
+
+# Bypass only the isolated Sega-logo routine; retain reset and title setup.
+[[widescreen_site]]
+addr = 0x2DD4
+kind = "game_hook"
+
+# Extend the native Options navigation with a host soundtrack choice.
+[[widescreen_site]]
+addr = 0x5E96
+kind = "game_hook"
+
+# HD Start finishes the title animation and opens choices in one press.
+[[widescreen_site]]
+addr = 0x6E26
+kind = "game_hook"

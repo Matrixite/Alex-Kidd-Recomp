@@ -1,0 +1,291 @@
+{
+  "fixture": "Stage selector injected during round card; not a playthrough",
+  "results": [
+    {
+      "stage": 1,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        0,
+        0
+      ],
+      "map": [
+        102968,
+        102968
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        320,
+        320
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 2,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        1,
+        1
+      ],
+      "map": [
+        110540,
+        110540
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        214,
+        214
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 3,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        2,
+        2
+      ],
+      "map": [
+        117874,
+        117874
+      ],
+      "x": [
+        305,
+        305
+      ],
+      "y": [
+        224,
+        224
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 4,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        3,
+        3
+      ],
+      "map": [
+        127720,
+        127720
+      ],
+      "x": [
+        281,
+        281
+      ],
+      "y": [
+        304,
+        304
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 5,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        4,
+        4
+      ],
+      "map": [
+        129530,
+        129530
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        304,
+        304
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 6,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        5,
+        5
+      ],
+      "map": [
+        138104,
+        138104
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        254,
+        254
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 7,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        6,
+        6
+      ],
+      "map": [
+        130434,
+        130434
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        320,
+        320
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 8,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        7,
+        7
+      ],
+      "map": [
+        151830,
+        151830
+      ],
+      "x": [
+        306,
+        306
+      ],
+      "y": [
+        260,
+        260
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 9,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        8,
+        8
+      ],
+      "map": [
+        156008,
+        156008
+      ],
+      "x": [
+        392,
+        392
+      ],
+      "y": [
+        320,
+        320
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 10,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        9,
+        9
+      ],
+      "map": [
+        158108,
+        158108
+      ],
+      "x": [
+        305,
+        305
+      ],
+      "y": [
+        301,
+        301
+      ],
+      "hdCapture": true
+    },
+    {
+      "stage": 11,
+      "nativeExit": 0,
+      "referenceExit": 0,
+      "scene": [
+        136,
+        136
+      ],
+      "round": [
+        10,
+        10
+      ],
+      "map": [
+        164556,
+        164556
+      ],
+      "x": [
+        376,
+        376
+      ],
+      "y": [
+        320,
+        320
+      ],
+      "hdCapture": true
+    }
+  ]
+}

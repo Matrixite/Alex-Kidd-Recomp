@@ -1,0 +1,8 @@
+{
+  "name": "start", "frames": 2400,
+  "input": [
+    {"begin": 1200, "end": 1210, "buttons": ["START"]},
+    {"begin": 1500, "end": 1510, "buttons": ["START"]},
+    {"begin": 1800, "end": 1810, "buttons": ["START"]}
+  ]
+}

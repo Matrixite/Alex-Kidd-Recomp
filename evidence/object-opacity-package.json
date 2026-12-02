@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-28",
+  "nativeTestsPassed": 11,
+  "nodeTestsPassed": 3,
+  "shadowSamplesVerified": 12,
+  "oldCaptureRejectedSamples": 12,
+  "roundsCoveredByAssetTest": 11,
+  "visualRouteRound": 1,
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "packagedRouteFrames": 3402,
+  "packagedImageMatchesSource": true,
+  "packagedImageVisuallyChecked": true,
+  "packageHashesVerified": 352,
+  "runtimeAssets": 324,
+  "executableSha256": "c470cd3ce78fb6f8c0f5a34c6cfb21863130242fd2169c36bbbcccf61f6fd691"
+}

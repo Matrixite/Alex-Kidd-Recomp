@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-28",
+  "nativeTestsPassed": 11,
+  "sourceIntegrationTestsPassed": 3,
+  "packagedMoneyTestPassed": true,
+  "balancesVerified": [0, 10, 1230, 4560, 7890, 0],
+  "allDigitsAndCurrencySymbolVerified": true,
+  "leadingBlanksCleared": true,
+  "f10AndControllerL3Verified": true,
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "jankenAndGameOverRegressionTestsPassed": true,
+  "packagedInternalImageMatchesSource": true,
+  "packagedImageVisuallyChecked": true,
+  "packageHashesVerified": 354,
+  "executableSha256": "54de5da09d54c45c8d8a547d96567862808c07553f758da90afafeee56047077"
+}

@@ -1,0 +1,14 @@
+{
+  "name":"action", "frames":4200,
+  "input":[
+    {"begin":1200,"end":1210,"buttons":["START"]},
+    {"begin":1500,"end":1510,"buttons":["START"]},
+    {"begin":1820,"end":2300,"buttons":["RIGHT"]},
+    {"begin":1840,"end":1852,"buttons":["C"]},
+    {"begin":1900,"end":1908,"buttons":["B"]},
+    {"begin":1980,"end":1992,"buttons":["C"]},
+    {"begin":2040,"end":2048,"buttons":["B"]},
+    {"begin":2140,"end":2152,"buttons":["C"]},
+    {"begin":2420,"end":3200,"buttons":["RIGHT"]}
+  ]
+}

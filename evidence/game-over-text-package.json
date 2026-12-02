@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-29",
+  "nativeTestsPassed": 11,
+  "integrationTestsPassed": 3,
+  "ordinaryGameOverRouteFrames": 3402,
+  "jankenGameOverFixtureFrames": 7252,
+  "eightLettersAndBlankSpaceVerified": true,
+  "nativePanelPreserved": true,
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "returnToTitleVerified": true,
+  "packagedImagesMatchSourceBothContexts": true,
+  "stageImageVisuallyChecked": true,
+  "jankenImageVisuallyChecked": true,
+  "packageHashesVerified": 354,
+  "runtimeAssets": 325,
+  "executableSha256": "605be6981cbfc20361f8a4c1dad327613713746911e3390d740b9cf67aaf9931",
+  "jankenFixtureNote": "The native Game Over initializer is invoked after reaching the theatre; this is not a natural losing playthrough."
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-28",
+  "cause": "The supplied HD artwork interpreted solid black seaweed as transparent holes.",
+  "poses": ["0x39F90", "0x39F98", "0x39FA0", "0x39FA8", "0x39FB0", "0x39FB8"],
+  "fix": "Two corrected canonical paintings with the original hardware flips, bounds and pivots; shared frame bindings replaced for all rounds.",
+  "nativeTestsPassed": 11,
+  "nodeTestsPassed": 6,
+  "oldPackageDarkCoreSamplesOutOf144": [4, 0, 0, 0, 0, 66],
+  "minimumPassingDarkCoreSamples": 120,
+  "fixture": "Six initialized native food actors placed in round one by input-script RAM writes; not a full level completion or all-round playthrough.",
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "allSixFlipsAndAnchorsVerified": true,
+  "packagedImageMatchesSource": true,
+  "packagedImageVisuallyChecked": true,
+  "packageHashesVerified": 354,
+  "runtimeAssets": 325,
+  "executableSha256": "1490e71438bb38e973ae9dcd70ddd1cdba48ec8b7dc4ce682c138e730f7dc077",
+  "sourceArtSha256": "111a0c33f2f2e1ba8f78e7ca92cacbb4a8ce849a7b168ef4cad5c79d28b06558",
+  "atlasSha256": "b03385b1115bb7c29eb0f97f141774cfb9444ea020a83cd9fcb7cdffffd96eb6"
+}

@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-24",
+  "status": "development build with live original/HD graphics toggle",
+  "fullPlaythroughVerified": false,
+  "romSha256": "2350db9a337486a673dcc82e6ca9885dc47793759b5ca884607448bd0259a948",
+  "executableSha256": "a31f65eb0056edf9d4b9b699862598038ff6fd9e3b682338c28de371777b6bdb",
+  "package": {
+    "directory": "dist/AlexKiddRecomp",
+    "runtimeAssets": 323,
+    "verifiedFiles": 350,
+    "allHashesPassed": true,
+    "alternateWorkingDirectoryLaunchPassed": true
+  },
+  "verification": {
+    "nativeTestsPassed": 9,
+    "afterTileFilteringFix": [
+      "Janken integration passed",
+      "Gameplay rendering integration passed",
+      "346 package hashes and600-frame portable launch passed",
+      "8602-frame portable Janken route passed with byte-identical HD PNG to tested source build"
+    ],
+    "lastFullNodeSuite": {
+      "date": "2026-10-24",
+      "passed": 17
+    },
+    "latestChecks": [
+      "Nine native CTests and seventeen Node regressions passed",
+      "350 package hashes and alternate-directory launch passed",
+      "Eight packaged runs completed sixteen original/HD display comparisons from both launch modes",
+      "Packaged toggles preserve guest RAM, native framebuffer and recorded audio commands"
+    ]
+  },
+  "janken": {
+    "scenario": "tests/scenarios/town-janken.json",
+    "frames": 8602,
+    "result": "tie",
+    "guestRamIdentical": true,
+    "nativeFramebufferIdentical": true,
+    "countdownCommand": "08B",
+    "voiceCommand": "101",
+    "screenshot": "build/release test cwd/packaged-janken.png",
+    "screenshotSha256": "0f75c3870acf39900adfc08479a9da02dac1a78d1146eda1c9dd00a6c27bfb32",
+    "background": "runtime-assets/janken/theatre-hd.png",
+    "backgroundSha256": "20a4f296a93d71276a330372205e8a9a81d1d032c6ceaec25d938d9593fd7ddd",
+    "nativeGraphicsRetained": [
+      "dialogue",
+      "prompts",
+      "currency",
+      "unmapped prizes"
+    ],
+    "remaining": [
+      "other opponents",
+      "win/loss branches"
+    ]
+  },
+  "review": {
+    "primaryDiffAndVisualInspection": true,
+    "independentReview": "Focused object implementation review completed; source crop finding fixed and verified, no remaining findings"
+  },
+  "coverage": "coverage.json",
+  "gameOver": {
+    "scenario": "tests/scenarios/game-over.json",
+    "frames": 3402,
+    "sceneAt3200": "AC",
+    "sceneAt3400": "84",
+    "guestRamIdentical": true,
+    "nativeFramebufferIdentical": true,
+    "liveMessagePreserved": true,
+    "packagedScreenshot": "build/release test cwd/packaged-game-over.png",
+    "screenshotSha256": "bc204cc9ca67b6da9405027684f45e2b610b61dc01fcc6bde67627d95a6b79fe",
+    "evidence": "game-over-hd.md"
+  },
+  "objects": {
+    "rounds": 11,
+    "tileIdentities": 108,
+    "suppliedSourceUnchanged": true,
+    "evidence": "hd-objects.md",
+    "atlasSha256": "f0f8cd0b0dc6cabc7d2e57274b84e457c6118d39c7f5ee69488730a21407742c"
+  },
+  "story": {
+    "evidence": "hd-story.md",
+    "romRange": "03A2C2–03A4BF",
+    "frames": 5002,
+    "screenshotSha256": "74746f0f58272cbf6d04ceb8c63c8e6c5c51f4ffaf346cdb10999f6d33c13208",
+    "skipFrames": 2512,
+    "atlasSha256": "ee1045cd3bb8f3924e3c044ae323bedf305498f1b445fec6a6693dfd303b30ea",
+    "scene": "A0",
+    "nativeFramebufferIdentical": true,
+    "screenshot": "build/release test cwd/packaged-story.png",
+    "review": "Focused reviewer caught incorrect clipping-test fixture, fixed. Reviewer hit usage limit before final sign-off; primary completed final diff and visual inspection.",
+    "guestRamIdentical": true
+  },
+  "graphicsToggle": {
+    "physicalControllerTested": false,
+    "persistent": false,
+    "controller": "Left-stick click (L3)",
+    "review": "Two findings fixed: modal event drains and stale capture artifacts. Reviewer rechecked and found no remaining concrete issue.",
+    "packagedEvidence": "graphics-toggle-package.json",
+    "evidence": "graphics-toggle.md",
+    "keyboard": "F10"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-27",
+  "nativeTestsPassed": 11,
+  "nodeTestsPassed": 4,
+  "routeFrames": 8602,
+  "selectionFramesVerified": {
+    "no": 7200,
+    "yes": 7250
+  },
+  "selectorFrame": "0x52EE",
+  "guestRamIdentical": true,
+  "nativeFramebufferIdentical": true,
+  "audioCommandsIdentical": true,
+  "packagedImageMatchesSource": true,
+  "packagedSelectionImagesVisuallyChecked": true,
+  "packageHashesVerified": 352,
+  "runtimeAssets": 324,
+  "handAsset": "runtime-assets/janken/selection-hand-hd.png",
+  "handAssetSha256": "1e2e137198248d0528ad7d8d4ba84bd09d68ca57ab302786373d65cbe4226c35",
+  "executableSha256": "05ff56176f6e716069c7eda62c18236423979ff0e99f478a660f2530ac5a618a"
+}
